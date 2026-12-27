@@ -1,6 +1,12 @@
 # 📊 Marketing & E-commerce Behaviour Analysis – Data Science Project
+## Project Contributors
+
+The Sinter Squad
 ## Author
-**Bibek Roy**
+Bibek Roy  
+B.Tech – Ceramic Technology  
+Government College of Engineering and Ceramic Technology (GCECT)
+
 ## 🎯 Project Overview
 
 This project focuses on performing comprehensive Exploratory Data Analysis (EDA) and advanced analytics on a Marketing & E-commerce dataset using Python.
